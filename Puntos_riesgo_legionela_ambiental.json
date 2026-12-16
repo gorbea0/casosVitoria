@@ -1,0 +1,1275 @@
+﻿
+
+ {
+  "D-1001": {
+    "nombre": "CC Zabalgana ACS",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1018": {
+    "nombre": "Fuente orn La Rosaleda de Arriaga",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.8606933852556, -2.681133443611]
+  },
+  "D-1019": {
+    "nombre": "Residencia Roure ACS",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1030": {
+    "nombre": "Camión cisterna limpieza",
+    "tipo": "VLV",
+    "subtipo": "VLV"
+  },
+  "D-1031": {
+    "nombre": "Barredora con aerosolización",
+    "tipo": "VLV",
+    "subtipo": "VLV"
+  },
+  "D-1032": {
+    "nombre": "Residencia Lovi",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1033": {
+    "nombre": "Fuente ornamental Pza Sta Barbara grulla",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.84522965543591, -2.66672613884827]
+  },
+  "D-1034": {
+    "nombre": "Fuente Pza Simón Bolivar",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.848548846772395, -2.66269560942619]
+  },
+  "D-1037": {
+    "nombre": "ES Gorbea Urartea",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.86385285133459, -2.7131673398750]
+  },
+  "D-1038": {
+    "nombre": "ES Foronda lavacoches",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.895869420260155, -2.70190084230467]
+  },
+  "D-1039": {
+    "nombre": "Centro de dia Blas de Otero",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1040": {
+    "nombre": "EI Zaramaga ACS",
+    "tipo": "Escuela infantil",
+    "subtipo": "ACS"
+  },
+  "D-1041": {
+    "nombre": "Polideportivo Aranako",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1042": {
+    "nombre": "CP Santa LUCIA ACS",
+    "tipo": "Escuela infantil",
+    "subtipo": "ACS"
+  },
+  "D-1043": {
+    "nombre": "Ceip Mariturri ACS",
+    "tipo": "Escuela infantil",
+    "subtipo": "ACS"
+  },
+  "D-1044": {
+    "nombre": "CEIP Angel Ganivet ACS",
+    "tipo": "Escuela infantil",
+    "subtipo": "ACS"
+  },
+  "D-1045": {
+    "nombre": "CEIP Aldaialde ACS",
+    "tipo": "Escuela infantil",
+    "subtipo": "ACS"
+  },
+  "D-1047": {
+    "nombre": "ACS Polideportivo El Campillo",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1048": {
+    "nombre": "ACS Fronton Abetxuko",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1054": {
+    "nombre": "Hotel Jardines Uleta ACS",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-1057": {
+    "nombre": "ACS Padel Jundiz",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-1058": {
+    "nombre": "ACS Vivagym",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-1059": {
+    "nombre": "ACS Padel norte",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-1060": {
+    "nombre": "Hotel Libere",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-1061": {
+    "nombre": "Residencia Aitona Urederra bi 25",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1062": {
+    "nombre": "Centro Mayores S Martin AFCH",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1064": {
+    "nombre": "Hotel Centro Vitoria ACS",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-1066": {
+    "nombre": "Centro de Mayores San Martin ACS",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1067": {
+    "nombre": "Fuente ornam Monasterio Leyre",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.86468306402665, -2.69745161280294]
+  },
+  "D-1068": {
+    "nombre": "Lavacoches Boulevard",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.86164072247478, -2.6642590193467246]
+  },
+  "D-1069": {
+    "nombre": "Lavacoches BP Salburua",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.8563873145512, -2.656798037682]
+  },
+  "D-1070": {
+    "nombre": "Fuente ornamental hegoalde",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.837365773819, -2.666938703225]
+  },
+  "D-1071": {
+    "nombre": "ES Repsol Lavacoches Vda Cantabrico 8",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.864255534882, -2.6605542376496]
+  },
+  "D-1072": {
+    "nombre": "Olarambe futbol ACS",
+    "tipo": "Campo de futbol",
+    "subtipo": "ACS"
+  },
+  "D-1072-2": {
+    "nombre": "Olaranbe campo futbol vestuarios abajo",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1073": {
+    "nombre": "Fuente ornamental Parque Este Salburua",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental"
+  },
+  "D-1074": {
+    "nombre": "Fuente ornamental Boulevard Salburua 10",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental"
+  },
+  "D-1075": {
+    "nombre": "Kirolclub Mendizorrotza ACS",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-1076": {
+    "nombre": "Gimnasio Fitness Park Vitoria. CC Boulevard",
+    "tipo": "Gimnasio",
+    "subtipo": "ACS"
+  },
+  "D-1077": {
+    "nombre": "Centro 3º edad Arana",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1079": {
+    "nombre": "Lavacoches Uritiasolo venta estrella",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.837007718016, -2.65837664748707]
+  },
+  "D-1080": {
+    "nombre": "Lavacoches Iparaguirre",
+    "tipo": "Gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.836926036184, -2.65971396580518]
+  },
+  "D-300": {
+    "nombre": "ACS Pabellón Deportivo Mendizorrotza",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-301": {
+    "nombre": "ACS Polideportivo Aranalde",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-302-PO": {
+    "nombre": "ACS Polideportivo Abetxuko",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-302-PI": {
+    "nombre": "ACS Piscinas abetxuko",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-302": {
+    "nombre": "ACS Piscinas Abetxuko",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-303": {
+    "nombre": "ACS Polideportivo Ariznavarra",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-304": {
+    "nombre": "ACS Polideportivo Arriaga",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-305": {
+    "nombre": "ACS Divino Maestro Colegio",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-306": {
+    "nombre": "ACS Polideportivo Landazuri",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-307": {
+    "nombre": "ACS CC Aldave",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-309": {
+    "nombre": "ACS CC Hegoalde",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-310": {
+    "nombre": "ACS CC Iparralde",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-311": {
+    "nombre": "ACS Parque de Gamarra",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-312": {
+    "nombre": "ACS CC Judizmendi",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-313": {
+    "nombre": "ACS CC Lakua-Sansomendi",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-314": {
+    "nombre": "ACS Fundación Estadio",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-315": {
+    "nombre": "ACS Frontones de Mendizorrotza",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-316": {
+    "nombre": "ACS Polideportivo San Andrés",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-317": {
+    "nombre": "ACS Residencia Ancianos Arcaia",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-318": {
+    "nombre": "ACS Complejo Deportivo Betoño",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-318-1": {
+    "nombre": "Betoño Campo de futbol ACS",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-318-2": {
+    "nombre": "Betoño vestuarios nuevos",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-318-3": {
+    "nombre": "Betoño aranako",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-319": {
+    "nombre": "ACS Piscinas de Mendizorrotza",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-320": {
+    "nombre": "ACS Residencia Ajuria",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-321": {
+    "nombre": "ACS Residencia Hermanitas de los Pobres",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-322": {
+    "nombre": "ACS Residencia Juan Pablo I",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-323": {
+    "nombre": "ACS Residencia Arana",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-324": {
+    "nombre": "ACS Residencia Etxebidea",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-325": {
+    "nombre": "ACS Residencia San Prudencio",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-326": {
+    "nombre": "ACS Residencia Quavitae Ariznavarra",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-328": {
+    "nombre": "ACS Residencia Txagorritxu",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-329": {
+    "nombre": "ACS Residencia Metroces",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-331": {
+    "nombre": "ACS Hotel Ciudad de Vitoria",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-332": {
+    "nombre": "ACS Hotel Gran H Lakua",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-333": {
+    "nombre": "ACS Hotel Gobeo Park",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-334": {
+    "nombre": "ACS Hotel General Alava",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-335": {
+    "nombre": "ACS Hotel Ruta de Europa",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-336": {
+    "nombre": "ACS Residencia Aurora",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-337": {
+    "nombre": "ACS Residencia Los Arquillos",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-338": {
+    "nombre": "Torre Centro Comercial Boulevard",
+    "tipo": "Centro comercial",
+    "subtipo": "Torre",
+	"coords": [42.861657250, -2.6675392237]
+	
+  },
+  "D-341": {
+    "nombre": "Torre Quavitae Residencia",
+    "tipo": "Residencia",
+    "subtipo": "Torre",
+	"coords": [42.839848710, -2.6955310886]
+	},
+  "D-352": {
+    "nombre": "Torre Dendaraba",
+    "tipo": "Centro comercial",
+    "subtipo": "Torre",
+	"coords": [42.84506716339, -2.66844821933],
+	"email":"h@hidrocontrol.net"
+  },
+  "D-353": {
+    "nombre": "Torre Centro Comercial Lakua",
+    "tipo": "Centro comercial",
+    "subtipo": "Torre"
+  },
+  "D-359": {
+    "nombre": "Torre El Corte Ingles",
+    "tipo": "Centro comercial",
+    "subtipo": "Torre",
+	"coords": [42.84481312339, -2.667879550615]
+  },
+  "D-361": {
+    "nombre": "Torre Edificio Opera",
+    "tipo": "Centro comercial",
+    "subtipo": "Torre",
+	"coords":[42.844118976004, -2.67049272406319],
+	"email":"sonia_lacuesta@hotmail.com"
+  },
+  "D-363": {
+    "nombre": "Torre EDAR de Crispijana",
+    "tipo": "Varios",
+    "subtipo": "Torre",
+	"coords":[42.853361372348644, -2.741892889055],
+	"email":"raul.cerezo@dam-aguas.es"
+  },
+  "D-365": {
+    "nombre": "ACS Residencia los Molinos",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-366": {
+    "nombre": "ACS Hotel Almoneda",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-367": {
+    "nombre": "ACS Hotel Amarica",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-368": {
+    "nombre": "ACS Hotel Barrachi",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-369": {
+    "nombre": "ACS Hotel Boulevard",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-370": {
+    "nombre": "ACS Hotel Canciller Ayala",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-371": {
+    "nombre": "ACS Hotel Dato",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-372": {
+    "nombre": "ACS Hotel Desiderio",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-373": {
+    "nombre": "ACS Hotel Duque de Wellington",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-374": {
+    "nombre": "ACS Hotel El Caserón",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-375": {
+    "nombre": "ACS CCIbaiondo",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-376": {
+    "nombre": "ACS Hotel Gorbea",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-377": {
+    "nombre": "ACS Hotel Holiday Inn Express",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-378": {
+    "nombre": "ACS Hotel Iradier",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-379": {
+    "nombre": "ACS Hotel La Bilbaína",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-380": {
+    "nombre": "ACS Hotel La Zuyana",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-381": {
+    "nombre": "ACS Hotel Palacio de Elorriaga",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-382": {
+    "nombre": "ACS Atlas",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-382-1": {
+    "nombre": "Atlas ACS circuito balneario",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-382-2": {
+    "nombre": "Atlas ACS circuito sala botiquin",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-382-3": {
+    "nombre": "Atlas ACS circuito gimnasio",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-383": {
+    "nombre": "ACS Pensión Casa 400",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-384": {
+    "nombre": "ACS Hotel Achuri",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-386": {
+    "nombre": "ACS Hydra Boulevard",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-387": {
+    "nombre": "ACS Gimnasio K2",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-389": {
+    "nombre": "ACS La Peña Vitoriana",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-392": {
+    "nombre": "ACS Bakh",
+    "tipo": "Polideportivo privado",
+    "subtipo": "ACS"
+  },
+  "D-394": {
+    "nombre": "ACS Piscinas Olabide",
+    "tipo": "Centro educativo",
+    "subtipo": "ACS"
+  },
+  "D-395": {
+    "nombre": "ACS Residencia Colisee Miñano",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-396": {
+    "nombre": "ACS Residencia Ariñez",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-397": {
+    "nombre": "ACS Residencia Otazu",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-398": {
+    "nombre": "ACS Residencia Lakua DFA",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-399": {
+    "nombre": "ACS Residencia Abetxuko",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-900": {
+    "nombre": "Riego Zumabide Aretxabaleta",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-901": {
+    "nombre": "Riego Maria Maeztu",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-904": {
+    "nombre": "Riego San Martin Bustinzuri",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-905": {
+    "nombre": "Riego San Martin interior",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-906": {
+    "nombre": "Riego San Martin Lago",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-907": {
+    "nombre": "Riego Arana",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-908": {
+    "nombre": "Riego Etxezarra",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-909": {
+    "nombre": "Riego Lakuabizkarra",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-910": {
+    "nombre": "Fte or Cuadrilla Vitoria",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.8581858242208, -2.6684876878667]
+  },
+  "D-911": {
+    "nombre": "Fte or Parque Norte",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.852662092203, -2.67027008323399]
+  },
+  "D-912": {
+    "nombre": "Fte or Constitución",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.85499170500697, -2.679168580942587]
+  },
+  "D-914": {
+    "nombre": "Fte or Gazalbide",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.85615851107105, -2.68620833474453]
+  },
+  "D-915": {
+    "nombre": "Fte or Iparralde",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.854741614836, -2.6673658089155]
+  },
+  "D-916": {
+    "nombre": "Fte or Galeon Lakua",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.8621433816209, -2.6967101023928]
+  },
+  "D-917": {
+    "nombre": "Fte or Juzgados",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.84436406402089, -2.68212915304183]
+  },
+  "D-918": {
+    "nombre": "Fte or Resid San Prudencio",
+    "tipo": "residencia",
+    "subtipo": "Fuente ornamental"
+  },
+  "D-919": {
+    "nombre": "ACS Hotel Catedral",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-920": {
+    "nombre": "ACS Residencia Elorri ACS",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-921": {
+    "nombre": "Riego Molinuevo",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-922": {
+    "nombre": "Fachada vegetal Europa",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-953": {
+    "nombre": "ACS Residencia Aitona Etxea",
+    "tipo": "residencia",
+    "subtipo": "ACS"
+  },
+  "D-958": {
+    "nombre": "ACS Restaurante La Brasa",
+    "tipo": "bar",
+    "subtipo": "ACS"
+  },
+  "D-959": {
+    "nombre": "Lavacoches Elefante Azul",
+    "tipo": "Lavacoches",
+    "subtipo": "lavacoches",
+	"coords":[42.83677872126, -2.6992571823933]
+  },
+  "D-960": {
+    "nombre": "Fuente orn Juan Pablo I",
+    "tipo": "residencia",
+    "subtipo": "Fuente ornamental"
+  },
+  "D-966": {
+    "nombre": "ACS Centro acogida social municipal",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-976": {
+    "nombre": "Riego Aranbizkarra",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-977": {
+    "nombre": "ACS CC Salburua ACS",
+    "tipo": "polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-978": {
+    "nombre": "Riego Salburua",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-979": {
+    "nombre": "Riego parque Zabalgana",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-980": {
+    "nombre": "Riego parque Arriaga",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-981": {
+    "nombre": "Riego parque el Prado",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-982": {
+    "nombre": "Riego Judimendi",
+    "tipo": "Varios",
+    "subtipo": "Riego"
+  },
+  "D-983": {
+    "nombre": "Geiser parque Arriaga",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.86288520850176, -2.6777551121044],
+	"email":"paisajeurbano@vitoria-gasteiz.org"
+  },
+  "D-987": {
+    "nombre": "Lavacoches Repsol Trianas",
+    "tipo": "gasolinera",
+    "subtipo": "lavacoches",
+	"coords":[42.83972316552165, -2.66237339976354]
+  },
+  "D-988": {
+    "nombre": "ACS Frontones Lakua 03 ACS",
+    "tipo": "Frontones",
+    "subtipo": "ACS"
+  },
+  "D-999": {
+    "nombre": "Fuente orn El Cocodrilo",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.84518192095005, -2.67831813897868]
+  },
+  "LEGIO-000": {
+    "nombre": "no programada legio",
+    "tipo": "Varios",
+  },
+  "D-1090": {
+    "nombre": "RESIDENCIA AGURE - ZABALGANA",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1104": {
+    "nombre": "Residencia Ascarza",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1087": {
+    "nombre": "RESIDENCIA LAKUA",
+    "tipo": "Residencia",
+    "subtipo": "AFCH Grifo"
+  },
+  "D-1105": {
+    "nombre": "Residencia Hogar Alavés",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1022": {
+    "nombre": "RESIDENCIA SAN IGNACIO",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1095": {
+    "nombre": "RESIDENCIA TAGORE",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1136": {
+    "nombre": "RESIDENCIA PALACIO DE LA BURULLERIA",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1109": {
+    "nombre": "Residencia Aiara",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1097": {
+    "nombre": "RESIDENCIA ALBERTIA CAMPUS",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1110": {
+    "nombre": "Residencia geriátrica El Pilar",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1096": {
+    "nombre": "Residencia Mercedarias Egoitza",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1088": {
+    "nombre": "Apparthotel passivhaus Kora Green City",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-1141": {
+    "nombre": "Apartamentos Irenaz",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-1082": {
+    "nombre": "Lavacoches Onaindia Ptal Arriaga 66",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords":[42.86882172453038, -2.67851617247947]
+  },
+  "D-1107": {
+    "nombre": "Lavacoches Ibaia Energy",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords":[42.829366137115, -2.7227249333878]
+  },
+  "D-1108": {
+    "nombre": "Lavacoches Ballenoil",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords":[42.836060284500, -2.70185318956172]
+  },
+  "D-319-1": {
+    "nombre": "Edificio social Mendizorrotza",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1081": {
+    "nombre": "Lavacoches lowcost venta estrella",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords":[42.83729173193958, -2.65792664393718]
+  },
+  "D-313-1": {
+    "nombre": "Polidep Lakua03 zona izd",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-313-2": {
+    "nombre": "Polidep Lakua 03 zona dcha",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-313-3": {
+    "nombre": "Polidep Lakua 03 campo futbol",
+    "tipo": "Polideportivo",
+    "subtipo": "ACS"
+  },
+  "D-1083": {
+    "nombre": "Lavacoches CEPSA Dusseldorf",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords":[42.852082855295, -2.71001174572264]
+  },
+  "D-1084": {
+    "nombre": "Fuente ornamental Deva",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.858453792584, -2.662314836460]
+  },
+  "D-1085": {
+    "nombre": "Lavacoches Ballenoil Adurza Vitoria2",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords":[42.8341511384322, -2.66603482397103]
+  },
+  "D-1091": {
+    "nombre": "Apartamentos Dreampark",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1089": {
+    "nombre": "SYNERGYM BORINBIZKARRA",
+    "tipo": "Gimnasio",
+    "subtipo": "ACS"
+  },
+  "D-1086": {
+    "nombre": "HOTEL IBIS BUDGET",
+    "tipo": "Hotel",
+    "subtipo": "ACS"
+  },
+  "D-1092": {
+    "nombre": "Fuente ornamental Abendaño",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.846077309158, -2.6835335561616]
+  },
+  "D-1093": {
+    "nombre": "Fuente ornamental Juan de Ayala",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1094 ": {
+    "nombre": "Fuente ornamental edificio Aqua Salburua",
+    "tipo": "Fuente ornamental",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.853649228732, -2.64932601207691]
+  },
+  "D-1098": {
+    "nombre": "Residencia Senda Corazonistas",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1099": {
+    "nombre": "Campo de Futbol Adurza",
+    "tipo": "Campo de futbol",
+    "subtipo": "Riego",
+	"coords":[42.833141017856, -2.66523256225470]
+  },
+  "D-1100": {
+    "nombre": "Campo de futbol Adurzabal",
+    "tipo": "Campo de futbol",
+    "subtipo": "Riego",
+	"coords":[42.832590265937064, -2.66327991422346]
+  },
+  "D-1101": {
+    "nombre": "Residencia Albertia Iradier",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1102": {
+    "nombre": "Residencia Egoitza",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1103": {
+    "nombre": "Residencia Goizalde",
+    "tipo": "Residencia",
+    "subtipo": "ACS"
+  },
+  "D-1106": {
+    "nombre": "Residencia IMQ-Igurco",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1111": {
+    "nombre": "Go Gym",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1112": {
+    "nombre": "Fitness Gasteiz (Energy Fitness)",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1113": {
+    "nombre": "Gimnasio Gasteiz Sport",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1114": {
+    "nombre": "Alta Fit Los Herrán",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1115 ": {
+    "nombre": "Dreamfit Vitoria",
+    "tipo": "Gimnasio",
+    "subtipo": "ACS"
+  },
+  "D-1116": {
+    "nombre": "Gimnasio Yin-Yang",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1117": {
+    "nombre": "Gimnasio Rodas",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1118": {
+    "nombre": "Campo de futbol La Vitoriana 01 (cementerio)",
+    "tipo": "Legio Riego",
+    "subtipo": "Riego",
+	"coords": [42.86102665640, -2.672290994207]
+  },
+  "D-1119": {
+    "nombre": "Campo de futbol La Vitoriana 2",
+    "tipo": "Legio Riego",
+    "subtipo": "Riego",
+	"coords": [42.86054300015, -2.6709874406685]
+  },
+  "D-1120": {
+    "nombre": "Campo de futbol Zaramaga",
+    "tipo": "Legio Riego",
+    "subtipo": "Riego",
+	"coords": [42.8581126478209, -2.6662388021364]
+  },
+  "D-390": {
+    "nombre": "Polideportivo Landázuri (ACS)",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-391": {
+    "nombre": "C.C.el Pilar",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-393": {
+    "nombre": "ACS Atlas",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-385": {
+    "nombre": "Pensión Arriaga",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-341-2": {
+    "nombre": "Quavitae, C/Teodoro G Zarate 14",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-341-1": {
+    "nombre": "Quavitae, C/Teodoro G Zarate 14",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-360-1": {
+    "nombre": "Hotel Barcelo, Avenida Gasteiz 45",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-361-2": {
+    "nombre": "Hotel Barcelo, Avenida Gasteiz 45",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-360-2": {
+    "nombre": "Hotel Barcelo, Avenida Gasteiz 45",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-362-1": {
+    "nombre": "Gran Hotel Lakua, Tarragona, 8",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-362-2": {
+    "nombre": "Gran Hotel Lakua, Tarragona, 8",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-263": {
+    "nombre": "RESIDENCIA LOS ARQUILLOS: Paseo de los Arquillos 11 bajo",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-364": {
+    "nombre": "Casa de Duchas C/ Correria 106",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-330": {
+    "nombre": "BARCELO HOTEL GASTEIZ, Avenida de Gasteiz, 45",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-302-POLI": {
+    "nombre": "Polideportivo Abetxuko ACS",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-319-LUD": {
+    "nombre": "Piscinas Mendizorrotza ACS",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-319-SOC": {
+    "nombre": "Mendizorrotza Centro Social ACS",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-10047": {
+    "nombre": "ACS Polideportivo El Campillo",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-314-2": {
+    "nombre": "ESTADIO SD Trinkete ACS",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1115": {
+    "nombre": "Dreamfit Vitoria",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1121": {
+    "nombre": "Lavacoches Shell Betoño",
+    "tipo": "Lavacoches",
+    "subtipo": "Lavacoches",
+	"coords": [42.86474837988303, -2.653187043598311]
+  },
+  "D-1023": {
+    "nombre": "ACS Residencia Erantsi",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1124": {
+    "nombre": "Lavacoches ES Repsol Portal de Gamarra",
+    "tipo": "Legio VLH",
+    "subtipo": "Lavacoches",
+	"coords": [42.86426268488, -2.66058702907]
+  },
+  "D-1125": {
+    "nombre": "Lavacoches ONA Low cost Portal de Gamarra",
+    "tipo": "Legio VLH",
+    "subtipo": "Lavacoches",
+	"coords":[42.87280547067821, -2.659219718797]
+  },
+  "D-1126": {
+    "nombre": "Synergym San Martin",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1127": {
+    "nombre": "Synergym Lakua",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1128": {
+    "nombre": "Synergym Zaramaga",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1129": {
+    "nombre": "Synergym Arana",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1130": {
+    "nombre": "Basic Fit Portal de Arriaga",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1131": {
+    "nombre": "Alta Fit Guridi",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1132": {
+    "nombre": "Cross fit Arana",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1134": {
+    "nombre": "Residencia Lorea Txago",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1135": {
+    "nombre": "Residencia Carema",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1133": {
+    "nombre": "Fuente ornamental 8 marzo",
+    "tipo": "Legio FOR",
+    "subtipo": "Fuente ornamental",
+	"coords":[42.85413331954953, -2.649010004079625]
+  },
+  "D-1138": {
+    "nombre": "Hotel Eire",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1142": {
+    "nombre": "Apartamentos Divan",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1139": {
+    "nombre": "Aparthotel Jardines de Arizti",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  },
+  "D-1140": {
+    "nombre": "Hotel Limehome",
+    "tipo": "Legio ACS",
+    "subtipo": "ACS"
+  }
+}
