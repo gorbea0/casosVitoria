@@ -1,0 +1,342 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de ubicaciones de casos</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; background: #f8fafc; color: #0f172a; }
+        h1 { font-size: 1.6rem; }
+        fieldset { border: 1px solid #cbd5e1; border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1.5rem; background: white; }
+        legend { font-weight: 600; padding: 0 0.5rem; }
+        label { display: block; margin-top: 0.8rem; font-size: 0.9rem; font-weight: 500; }
+        input[type="text"], input[type="date"] { width: 100%; padding: 0.5rem; border: 1px solid #94a3b8; border-radius: 6px; font-size: 1rem; box-sizing: border-box; }
+        .fila-coords { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 0.6rem; }
+        .fila-coords input { flex: 2; }
+        .fila-coords select { flex: 1; padding: 0.5rem; border-radius: 6px; border: 1px solid #94a3b8; }
+        .fila-coords button { background: #ef4444; color: white; border: none; border-radius: 6px; padding: 0.5rem 0.8rem; cursor: pointer; }
+        button.principal { background: #2563eb; color: white; border: none; border-radius: 8px; padding: 0.7rem 1.2rem; font-size: 1rem; cursor: pointer; margin-top: 0.5rem; }
+        button.secundario { background: #64748b; color: white; border: none; border-radius: 8px; padding: 0.7rem 1.2rem; font-size: 1rem; cursor: pointer; margin-left: 0.5rem; }
+        button:hover { filter: brightness(0.95); }
+        .error { color: #dc2626; font-size: 0.9rem; margin-top: 0.3rem; }
+        .ok { color: #16a34a; font-size: 0.9rem; margin-top: 0.3rem; }
+        #mensaje { margin-top: 1rem; font-weight: 500; }
+        #listaCasos { font-size: 0.85rem; color: #334155; margin-top: 0.5rem; }
+        .card { background: #f1f5f9; border-radius: 8px; padding: 0.6rem 0.8rem; margin-bottom: 0.5rem; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+<h1>📁 Gestor de ubicaciones de casos</h1>
+
+<fieldset>
+    <legend>1. Cargar JSON existente</legend>
+    <input type="file" id="inputArchivo" accept=".json,application/json">
+    <div id="estadoCarga" class="ok"></div>
+    <div id="listaCasos"></div>
+</fieldset>
+
+<fieldset>
+    <legend>2. Añadir nuevo caso</legend>
+    <label for="codigo">Código del caso (ej: C-12615)</label>
+    <input type="text" id="codigo" placeholder="C-12615">
+
+    <label for="fecha">Fecha (formato español: dd/mm/aaaa)</label>
+    <input type="text" id="fecha" placeholder="23/06/2026">
+
+    <label>Ubicaciones</label>
+    <div id="contenedorUbicaciones"></div>
+    <button type="button" id="btnAnadirUbicacion" class="secundario" style="margin-top:0.4rem;">➕ Añadir otra ubicación</button>
+
+    <div id="errorNuevo" class="error"></div>
+    <div style="margin-top:1rem;">
+        <button type="button" id="btnAnadirCaso" class="principal">✅ Añadir caso a la lista</button>
+    </div>
+</fieldset>
+
+<fieldset>
+    <legend>3. Guardar JSON</legend>
+    <button type="button" id="btnGuardar" class="principal">💾 Descargar JSON con todos los casos</button>
+    <div id="mensajeGuardar" class="ok"></div>
+</fieldset>
+
+<script>
+(function() {
+    // ---- Estado ----
+    let casosOriginales = [];   // array de objetos tal cual vienen del JSON
+    let casosNuevos = [];       // array de objetos con misma estructura
+
+    // ---- Referencias DOM ----
+    const inputArchivo = document.getElementById('inputArchivo');
+    const estadoCarga = document.getElementById('estadoCarga');
+    const listaCasosDiv = document.getElementById('listaCasos');
+    const contenedorUbicaciones = document.getElementById('contenedorUbicaciones');
+    const btnAnadirUbicacion = document.getElementById('btnAnadirUbicacion');
+    const btnAnadirCaso = document.getElementById('btnAnadirCaso');
+    const btnGuardar = document.getElementById('btnGuardar');
+    const errorNuevo = document.getElementById('errorNuevo');
+    const mensajeGuardar = document.getElementById('mensajeGuardar');
+
+    // ---- Utilidades ----
+    function parsearCoordenadas(texto) {
+        // Acepta "42.8587, -2.6811" o "42.8587,-2.6811" (con espacios opcionales)
+        const limpio = texto.trim();
+        const partes = limpio.split(',').map(p => p.trim());
+        if (partes.length !== 2) return null;
+        const lat = Number(partes[0]);
+        const lon = Number(partes[1]);
+        if (isNaN(lat) || isNaN(lon)) return null;
+        // Rango válido de latitud [-90,90] y longitud [-180,180]
+        if (lat < -90 || lat > 90 || lon < -180 || lon > 180) return null;
+        return [lat, lon];
+    }
+
+    function parsearFechaEspanol(texto) {
+        // Espera dd/mm/aaaa
+        const m = texto.trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+        if (!m) return null;
+        const dia = parseInt(m[1], 10);
+        const mes = parseInt(m[2], 10);
+        const anio = parseInt(m[3], 10);
+        // Validar fecha real
+        const d = new Date(anio, mes - 1, dia);
+        if (d.getFullYear() !== anio || d.getMonth() !== mes - 1 || d.getDate() !== dia) return null;
+        // Devolver ISO yyyy-mm-dd
+        return `${anio}-${String(mes).padStart(2,'0')}-${String(dia).padStart(2,'0')}`;
+    }
+
+    function etiquetaNormalizada(valor) {
+        // Acepta null o string. Si es string, lo dejamos tal cual (pero recortado)
+        if (valor === null || valor === undefined) return null;
+        const s = String(valor).trim();
+        return s === '' ? null : s;
+    }
+
+    // ---- Renderizar lista de casos cargados ----
+    function renderizarListaCasos() {
+        listaCasosDiv.innerHTML = '';
+        const total = casosOriginales.length + casosNuevos.length;
+        if (total === 0) {
+            listaCasosDiv.textContent = 'No hay casos cargados todavía.';
+            return;
+        }
+        const titulo = document.createElement('div');
+        titulo.style.fontWeight = '600';
+        titulo.style.marginBottom = '0.4rem';
+        titulo.textContent = `Casos en memoria: ${total} (originales: ${casosOriginales.length}, nuevos: ${casosNuevos.length})`;
+        listaCasosDiv.appendChild(titulo);
+
+        // Mostrar solo un resumen de los últimos 8 para no saturar
+        const todos = [...casosOriginales, ...casosNuevos];
+        const ultimos = todos.slice(-8).reverse();
+        ultimos.forEach(c => {
+            const div = document.createElement('div');
+            div.className = 'card';
+            const numUbic = Array.isArray(c.ubicaciones) ? c.ubicaciones.length : 0;
+            div.textContent = `${c.id} — ${c.fecha} — ${numUbic} ubicación(es)`;
+            listaCasosDiv.appendChild(div);
+        });
+        if (todos.length > 8) {
+            const mas = document.createElement('div');
+            mas.style.fontSize = '0.8rem';
+            mas.style.color = '#64748b';
+            mas.textContent = `... y ${todos.length - 8} más`;
+            listaCasosDiv.appendChild(mas);
+        }
+    }
+
+    // ---- Cargar archivo JSON ----
+    inputArchivo.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function(ev) {
+            try {
+                const data = JSON.parse(ev.target.result);
+                if (!Array.isArray(data)) throw new Error('El JSON debe ser un array de casos');
+                // Validación mínima de estructura
+                for (const item of data) {
+                    if (typeof item !== 'object' || item === null) throw new Error('Cada caso debe ser un objeto');
+                    if (typeof item.id !== 'string') throw new Error('Cada caso debe tener "id" string');
+                    if (typeof item.fecha !== 'string') throw new Error('Cada caso debe tener "fecha" string');
+                    if (!Array.isArray(item.ubicaciones)) throw new Error('Cada caso debe tener "ubicaciones" array');
+                }
+                casosOriginales = data;
+                casosNuevos = [];
+                estadoCarga.textContent = `✅ Cargados ${data.length} casos correctamente.`;
+                estadoCarga.className = 'ok';
+                renderizarListaCasos();
+            } catch (err) {
+                estadoCarga.textContent = `❌ Error al cargar: ${err.message}`;
+                estadoCarga.className = 'error';
+                casosOriginales = [];
+                casosNuevos = [];
+                renderizarListaCasos();
+            }
+        };
+        reader.readAsText(file);
+    });
+
+    // ---- Gestión de filas de ubicación ----
+    function crearFilaUbicacion(esPrimera) {
+        const fila = document.createElement('div');
+        fila.className = 'fila-coords';
+
+        const inputCoords = document.createElement('input');
+        inputCoords.type = 'text';
+        inputCoords.placeholder = '42.8587, -2.6811';
+        inputCoords.dataset.rol = 'coords';
+
+        const selectEtiqueta = document.createElement('select');
+        selectEtiqueta.dataset.rol = 'etiqueta';
+        const opciones = ['Casa', 'Trabajo', 'Ocio', 'Compras', 'Lavacoche', 'Otro'];
+        const optVacio = document.createElement('option');
+        optVacio.value = '';
+        optVacio.textContent = '— sin etiqueta —';
+        selectEtiqueta.appendChild(optVacio);
+        opciones.forEach(op => {
+            const o = document.createElement('option');
+            o.value = op;
+            o.textContent = op;
+            selectEtiqueta.appendChild(o);
+        });
+
+        const btnEliminar = document.createElement('button');
+        btnEliminar.type = 'button';
+        btnEliminar.textContent = '✕';
+        btnEliminar.title = 'Eliminar esta ubicación';
+        btnEliminar.addEventListener('click', function() {
+            // No permitir eliminar la única fila
+            if (contenedorUbicaciones.children.length > 1) {
+                fila.remove();
+            }
+        });
+
+        fila.appendChild(inputCoords);
+        fila.appendChild(selectEtiqueta);
+        fila.appendChild(btnEliminar);
+        return fila;
+    }
+
+    // Inicializar con una fila
+    contenedorUbicaciones.appendChild(crearFilaUbicacion(true));
+
+    btnAnadirUbicacion.addEventListener('click', function() {
+        contenedorUbicaciones.appendChild(crearFilaUbicacion(false));
+    });
+
+    // ---- Añadir caso ----
+    btnAnadirCaso.addEventListener('click', function() {
+        errorNuevo.textContent = '';
+        errorNuevo.className = 'error';
+
+        const codigo = document.getElementById('codigo').value.trim();
+        if (!codigo) {
+            errorNuevo.textContent = 'El código del caso es obligatorio.';
+            return;
+        }
+        // Validar código único (opcional, pero útil)
+        const todos = [...casosOriginales, ...casosNuevos];
+        if (todos.some(c => c.id === codigo)) {
+            errorNuevo.textContent = `Ya existe un caso con código "${codigo}".`;
+            return;
+        }
+
+        const fechaTexto = document.getElementById('fecha').value.trim();
+        const fechaISO = parsearFechaEspanol(fechaTexto);
+        if (!fechaISO) {
+            errorNuevo.textContent = 'Fecha inválida. Usa formato dd/mm/aaaa (ej: 23/06/2026).';
+            return;
+        }
+
+        const filas = contenedorUbicaciones.querySelectorAll('.fila-coords');
+        const ubicaciones = [];
+        let hayError = false;
+
+        filas.forEach((fila, idx) => {
+            const inputCoords = fila.querySelector('input[data-rol="coords"]');
+            const selectEtiqueta = fila.querySelector('select[data-rol="etiqueta"]');
+            const textoCoords = inputCoords.value.trim();
+
+            // Si la fila está completamente vacía y no es la primera, la ignoramos
+            if (!textoCoords && idx > 0) return;
+
+            if (!textoCoords) {
+                errorNuevo.textContent = `La ubicación ${idx+1} no tiene coordenadas.`;
+                hayError = true;
+                return;
+            }
+
+            const coords = parsearCoordenadas(textoCoords);
+            if (!coords) {
+                errorNuevo.textContent = `Coordenadas inválidas en ubicación ${idx+1}. Usa "lat, lon" (ej: 42.8587, -2.6811).`;
+                hayError = true;
+                return;
+            }
+
+            const etiqueta = etiquetaNormalizada(selectEtiqueta.value);
+            ubicaciones.push({
+                coords: coords,
+                etiqueta: etiqueta
+            });
+        });
+
+        if (hayError) return;
+
+        if (ubicaciones.length === 0) {
+            errorNuevo.textContent = 'Debe añadir al menos una ubicación con coordenadas válidas.';
+            return;
+        }
+
+        const nuevoCaso = {
+            id: codigo,
+            fecha: fechaISO,
+            ubicaciones: ubicaciones
+        };
+
+        casosNuevos.push(nuevoCaso);
+        renderizarListaCasos();
+
+        // Limpiar formulario (dejamos código y fecha vacíos, y una fila de ubicación)
+        document.getElementById('codigo').value = '';
+        document.getElementById('fecha').value = '';
+        contenedorUbicaciones.innerHTML = '';
+        contenedorUbicaciones.appendChild(crearFilaUbicacion(true));
+
+        errorNuevo.textContent = '';
+        errorNuevo.className = 'ok';
+        errorNuevo.textContent = `✅ Caso ${codigo} añadido correctamente.`;
+    });
+
+    // ---- Guardar JSON ----
+    btnGuardar.addEventListener('click', function() {
+        mensajeGuardar.textContent = '';
+        mensajeGuardar.className = 'ok';
+
+        const todos = [...casosOriginales, ...casosNuevos];
+        if (todos.length === 0) {
+            mensajeGuardar.textContent = 'No hay casos para guardar.';
+            mensajeGuardar.className = 'error';
+            return;
+        }
+
+        const jsonStr = JSON.stringify(todos, null, 2);
+        const blob = new Blob([jsonStr], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'ubicaciones_casos_actualizado.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+
+        mensajeGuardar.textContent = `✅ Descargado JSON con ${todos.length} casos (${casosOriginales.length} originales + ${casosNuevos.length} nuevos).`;
+    });
+
+    // ---- Inicializar lista ----
+    renderizarListaCasos();
+
+})();
+</script>
+</body>
+</html>
