@@ -727,5 +727,99 @@
         "etiqueta": "Casa"
       }
     ]
+  },
+  {
+    "id": "C-12516",
+    "fecha": "2025-12-04",
+    "ubicaciones": [
+      {
+        "coords": [
+          42.974167,
+          -2.713611
+        ],
+        "etiqueta": "Casa"
+      },
+      {
+        "coords": [
+          42.846237,
+          -2.7387
+        ],
+        "etiqueta": "Trabajo"
+      },
+      {
+        "coords": [
+          42.9161,
+          -2.7106
+        ],
+        "etiqueta": "Otro"
+      }
+    ]
+  },
+  {
+    "id": "C-12514",
+    "fecha": "2025-11-29",
+    "ubicaciones": [
+      {
+        "coords": [
+          42.8564275,
+          -2.6717947
+        ],
+        "etiqueta": "Casa"
+      },
+      {
+        "coords": [
+          42.84735,
+          -2.66838
+        ],
+        "etiqueta": "Otro"
+      }
+    ]
+  },
+  {
+    "id": "C-12513",
+    "fecha": "2025-11-23",
+    "ubicaciones": [
+      {
+        "coords": [
+          42.85171,
+          -2.658537
+        ],
+        "etiqueta": "Casa"
+      },
+      {
+        "coords": [
+          42.8528,
+          -2.67506
+        ],
+        "etiqueta": "Trabajo"
+      }
+    ]
+  },
+  {
+    "id": "C-12512",
+    "fecha": "2025-11-22",
+    "ubicaciones": [
+      {
+        "coords": [
+          42.8178,
+          -2.8081
+        ],
+        "etiqueta": "Casa"
+      },
+      {
+        "coords": [
+          42.834905,
+          -2.732446
+        ],
+        "etiqueta": "Trabajo"
+      },
+      {
+        "coords": [
+          42.84735,
+          -2.64815
+        ],
+        "etiqueta": "Otro"
+      }
+    ]
   }
 ]
